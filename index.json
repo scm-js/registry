@@ -2,7 +2,7 @@
   "format": 1,
   "name": "scm-js plugins",
   "description": "The plugins published by the scm-js project.",
-  "generated": "2026-12-25T18:00:05.393Z",
+  "generated": "2026-12-25T19:01:14.754Z",
   "plugins": [
     {
       "spec": "github:scm-js/plugin-aftermath",
@@ -348,7 +348,7 @@
     {
       "spec": "github:scm-js/plugin-trigscript",
       "name": "TrigScript",
-      "version": "4.6.1",
+      "version": "4.6.2",
       "description": "TypeScript kept inside the map. Ordinary TypeScript — files, imports, helpers, loops — runs when the script is applied and records one trigger per trigger() call: ordinary triggers that play on every version. Code inside program(() => { … }) runs in the game — variables, loops, functions, sleep — and is built into the map by TrigScript itself when you save; a map with a program needs StarCraft: Remastered. Checked as you type against the map's own names, with a built-in simulator.",
       "author": "Jeany",
       "repo": "https://github.com/scm-js/plugin-trigscript",
@@ -360,9 +360,9 @@
         "scripting",
         "typescript"
       ],
-      "tag": "v4.6.1",
-      "commit": "7c3649df1d4e7613f478e20e534ef0c007617fc9",
-      "updated": "2026-12-03T15:28:10Z",
+      "tag": "v4.6.2",
+      "commit": "416c3080dcf32bd8ec3384bee51d261704dc07b1",
+      "updated": "2026-12-25T18:40:37Z",
       "default": true
     },
     {
