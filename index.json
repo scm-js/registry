@@ -2,7 +2,7 @@
   "format": 1,
   "name": "scm-js plugins",
   "description": "The plugins published by the scm-js project.",
-  "generated": "2026-12-28T16:31:26.428Z",
+  "generated": "2026-12-28T16:54:32.835Z",
   "plugins": [
     {
       "spec": "github:scm-js/plugin-aftermath",
@@ -102,6 +102,20 @@
       "tag": "v1.1.1",
       "commit": "e4c7b806e2756a26f089d99dc775dbc43ed15e1c",
       "updated": "2026-11-09T04:20:41Z"
+    },
+    {
+      "spec": "github:scm-js/plugin-mods",
+      "name": "Mod Editor",
+      "version": "0.6.1",
+      "description": "Open a mod (a folder, an .mpq, a mod's .exe or a .zip) and edit its tables, strings, animation scripts and AI scripts beside the map. The editor draws with the mod's files as you change them: change a unit's hit points and the Unit Settings default follows. Save as an MPQ or as a folder of text, see what changed, check it, and play it on the play page.",
+      "author": "Jeany",
+      "repo": "https://github.com/scm-js/plugin-mods",
+      "homepage": "https://github.com/scm-js/plugin-mods",
+      "icon": "icon.svg",
+      "api": 1,
+      "tag": "v0.6.1",
+      "commit": "3fad0700811f5d59e9d46f2e1474845e1437a767",
+      "updated": "2026-12-25T17:58:49Z"
     },
     {
       "spec": "github:scm-js/plugin-paint",
@@ -334,7 +348,7 @@
     {
       "spec": "github:scm-js/plugin-trigscript",
       "name": "TrigScript",
-      "version": "4.7.1",
+      "version": "4.8.0",
       "description": "TypeScript kept inside the map. Ordinary TypeScript — files, imports, helpers, loops — runs when the script is applied and records one trigger per trigger() call: ordinary triggers that play on every version. Code inside program(() => { … }) runs in the game — variables, loops, functions, sleep — and is built into the map by TrigScript itself when you save; a map with a program needs StarCraft: Remastered. Checked as you type against the map's own names, with a built-in simulator.",
       "author": "Jeany",
       "repo": "https://github.com/scm-js/plugin-trigscript",
@@ -346,9 +360,9 @@
         "scripting",
         "typescript"
       ],
-      "tag": "v4.7.1",
-      "commit": "c083b209ee1fcc1fae325cd148fa76ebda1966d3",
-      "updated": "2026-12-27T06:26:01Z",
+      "tag": "v4.8.0",
+      "commit": "b9398483dde200362216eb59ecf2b3a7f07cd3ed",
+      "updated": "2026-12-28T16:52:25Z",
       "default": true
     },
     {
